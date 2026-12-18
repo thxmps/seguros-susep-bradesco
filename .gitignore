@@ -1,0 +1,10 @@
+# cache e configuracoes locais do Power BI
+**/.pbi/
+*.abf
+# dados brutos e arquivo unico
+raw/
+*.csv
+*.pbix
+
+# projeto do power bi fica so no computador
+powerbi/

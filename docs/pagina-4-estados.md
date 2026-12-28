@@ -11,7 +11,7 @@ Onde a Bradesco ganha e onde perde.
 | Maior estado | **São Paulo** | R$ 1,54B, 28,7% do prêmio |
 | 5 maiores estados | **60%** | SP, PR, MG, RS e SC |
 | Estados mais fortes | **15 de 22** | Fatia maior que os 11,20% do Brasil |
-| Estados que cresceram a fatia | **7 de 22** | Comparado com 2025 |
+| Estados em que ganhou fatia | **7 de 22** | Comparado com 2025 |
 
 ## Gráficos
 

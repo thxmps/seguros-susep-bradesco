@@ -8,6 +8,30 @@ A empresa está ganhando ou perdendo espaço? E o crescimento é saudável?
 
 **[Abrir o dashboard interativo](https://app.powerbi.com/view?r=eyJrIjoiYjgxNTI1ZmItZjVkOC00MzkzLWEyY2EtNDUyMjM5Y2NkMzA1IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9)**
 
+<details>
+<summary><h3>Ver as quatro páginas (clique para abrir)</h3></summary>
+<br>
+
+Os valores de 2026 vão de janeiro a setembro.
+
+**Resumo.** A resposta em uma tela: perde espaço, mas o custo ainda é melhor que o do mercado.
+
+<img src="imagens/pagina1-resumo.png" alt="Resumo">
+
+**Mercado.** A Bradesco é a 4ª, com 11,2%, atrás de Porto Seguro, Allianz e Tokio Marine.
+
+<img src="imagens/pagina2-mercado.png" alt="Mercado">
+
+**Crescimento saudável.** O combinado segue melhor que o do mercado, mas piora desde 2023.
+
+<img src="imagens/pagina3-saude.png" alt="Crescimento saudável">
+
+**Estados.** São Paulo pede atenção: 28,7% das vendas, fatia de 7,9% e sinistro de 73,4%.
+
+<img src="imagens/pagina4-estados.png" alt="Estados">
+
+</details>
+
 <img src="imagens/pagina1-resumo.png" alt="Página de resumo do dashboard">
 
 </div>
@@ -103,31 +127,7 @@ Dá para escolher o ano, e os números e textos mudam junto. No painel, K, M e B
 | [4. Estados](docs/pagina-4-estados.md) | Onde ganha e onde perde |
 
 <details>
-<summary><b>Ver as quatro páginas</b></summary>
-<br>
-
-Os valores de 2026 vão de janeiro a setembro.
-
-**Resumo.** A resposta em uma tela: perde espaço, mas o custo ainda é melhor que o do mercado.
-
-<img src="imagens/pagina1-resumo.png" alt="Resumo">
-
-**Mercado.** A Bradesco é a 4ª, com 11,2%, atrás de Porto Seguro, Allianz e Tokio Marine.
-
-<img src="imagens/pagina2-mercado.png" alt="Mercado">
-
-**Crescimento saudável.** O combinado segue melhor que o do mercado, mas piora desde 2023.
-
-<img src="imagens/pagina3-saude.png" alt="Crescimento saudável">
-
-**Estados.** São Paulo pede atenção: 28,7% das vendas, fatia de 7,9% e sinistro de 73,4%.
-
-<img src="imagens/pagina4-estados.png" alt="Estados">
-
-</details>
-
-<details>
-<summary><b>Ano a ano</b></summary>
+<summary><h3>Ano a ano (clique para abrir)</h3></summary>
 <br>
 
 | Ano | Fatia e posição | O que aconteceu |

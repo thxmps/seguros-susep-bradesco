@@ -4,6 +4,8 @@
 
 A empresa está ganhando ou perdendo espaço? E o crescimento é saudável?
 
+**Resposta:** perde espaço desde 2024. O crescimento ainda é saudável, mas está piorando, e o primeiro lugar a olhar é São Paulo.
+
 **[Abrir o dashboard interativo](https://app.powerbi.com/view?r=eyJrIjoiYjgxNTI1ZmItZjVkOC00MzkzLWEyY2EtNDUyMjM5Y2NkMzA1IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9)**
 
 <img src="imagens/pagina1-resumo.png" alt="Página de resumo do dashboard">
@@ -50,9 +52,13 @@ São Paulo sozinho é 28,7% das vendas. Lá a fatia da Bradesco é de 7,9% (era 
 
 ## O que eu faria
 
-1. Começar por São Paulo, revendo preço e risco antes de tentar vender mais.
-2. Acompanhar o combinado todo mês, separando sinistro de comissão, para saber qual dos dois está puxando.
-3. Entender o Paraná e o Mato Grosso, onde as vendas caíram 10% e 18% entre 2023 e 2025.
+| Ação | Quanto vale | Como saber se deu certo |
+|---|---|---|
+| 1. Rever preço e risco em São Paulo antes de vender mais | Cerca de R$ 140 milhões de sinistro acima do ritmo do mercado, de jan a set de 2026 | O sinistro do estado sair de 73,4% em direção aos 64,3% do mercado |
+| 2. Acompanhar o combinado todo mês, separando sinistro de comissão | Cada ponto do combinado vale cerca de R$ 52 milhões em nove meses | O combinado parar de subir |
+| 3. Entender a queda no Paraná e em Mato Grosso | Juntos, venderam R$ 140 milhões a menos em 2025 do que em 2023 | As vendas voltarem a crescer nos dois estados |
+
+A conta de São Paulo multiplica a diferença de 9,1 pontos pelo prêmio do estado, R$ 1,54 bilhão. Ela dá o tamanho do problema, não é uma economia garantida.
 
 ## O que os dados não respondem
 
@@ -110,6 +116,8 @@ Dá para escolher o ano, e os números e textos mudam junto. No painel, K, M e B
 | 2024 | 11,86% · 4º | Vendeu menos, com o mercado crescendo |
 | 2025 | 11,25% · 4º | Voltou a crescer, devagar |
 | 2026 (jan a set) | 11,20% · 4º | Vende mais que em 2025, abaixo do ritmo do mercado |
+
+Nesta tabela, os anos fechados contam de janeiro a dezembro. Por isso 2025 aparece com 11,25%, enquanto o painel mostra 11,38% ao comparar os mesmos meses de 2026.
 
 </details>
 

@@ -151,6 +151,8 @@ Nesta tabela, os anos fechados contam de janeiro a dezembro. Por isso 2025 apare
 
 **Autor: Thompson**
 
+Contato: [tmlimawork@gmail.com](mailto:tmlimawork@gmail.com)
+
 <sub>Projeto de estudo, sem vínculo com a Bradesco ou a SUSEP. Bandeiras: Wikimedia Commons.</sub>
 
 </div>

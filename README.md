@@ -19,16 +19,44 @@ Dashboard em Power BI com dados públicos da SUSEP, de janeiro de 2019 a setembr
 
 Demanda de um gestor fictício (cenário de treino).
 
-## <img src="imagens/icones/resposta.svg" width="26" align="top" alt=""> Resposta geral (2019 a 2026)
+## <img src="imagens/icones/resposta.svg" width="26" align="top" alt=""> Resposta geral (2019 a set/2026)
 
-**Cresceu e sempre foi mais eficiente que o mercado, mas perde espaço desde 2024.**
+**A Bradesco opera com custo menor que o do mercado, mas perde espaço desde 2024.**
 
-- A fatia do mercado subiu de 11,41% (2019) até o pico de 12,47% (2023) e caiu para 11,20% (2026).
-- O combinado ficou **melhor que o do mercado em todos os 8 anos**.
-- O prêmio anual passou de R$ 4,12B (2019) para R$ 6,93B (2025).
-- No ranking, saiu de 2º lugar (2019 e 2020) para 4º (2024 a 2026).
+| Pergunta | Resposta | Evidência |
+|---|---|---|
+| Ganha ou perde espaço? | **Perde** | Fatia de 12,47% (2023) para 11,20% (jan–set 2026) |
+| O crescimento é saudável? | **Ainda sim, mas piorando** | Combinado de 72,0% (2023) para 77,5%; mercado em 83,3% |
+| Onde está o risco? | **Nos maiores estados** | Nos 5 maiores, o sinistro dela está acima do mercado |
+
+O combinado ficou melhor que o do mercado em todos os 8 anos, e o prêmio anual passou de R$ 4,12 bi (2019) para R$ 6,93 bi (2025).
 
 **Combinado** = quanto do prêmio vai para sinistros e despesas de venda. Quanto menor, melhor.
+
+## <img src="imagens/icones/descoberta.svg" width="26" align="top" alt=""> O ponto de atenção
+
+Nos cinco estados que somam 60% das vendas (jan–set 2026):
+
+| Estado | Sinistro Bradesco | Sinistro mercado |
+|---|---|---|
+| SP | 73,4% | 64,3% |
+| PR | 78,0% | 72,4% |
+| MG | 70,9% | 70,6% |
+| RS | 74,0% | 69,5% |
+| SC | 76,9% | 72,8% |
+
+A visão por estado usa sinistralidade direta, que não é comparável com a nacional. Na nacional, a Bradesco aparece melhor que o mercado (59,7% x 61,4%).
+
+## <img src="imagens/icones/caminho.svg" width="26" align="top" alt=""> O que eu faria
+
+1. **Começar por São Paulo:** 28,7% das vendas dela, fatia de só 7,9% (era 8,3%) e a maior diferença de sinistro entre os 10 maiores estados. Revisar preço e risco antes de buscar volume.
+2. **Acompanhar o combinado todo mês**, que sobe desde 2024.
+3. **Investigar Paraná e Mato Grosso**, onde as vendas caíram 10% e 18% de 2023 a 2025.
+
+## <img src="imagens/icones/contexto.svg" width="26" align="top" alt=""> O que os dados não permitem afirmar
+
+- **Hipótese a testar:** a Bradesco pode estar trocando fatia por margem. A base não tem preço nem quantidade de apólices para confirmar.
+- O ranking é por empresa, não por grupo. Em 2019 e 2020 a Allianz aparece dividida em duas, por isso a comparação de posição com esses anos não é segura.
 
 ## <img src="imagens/icones/anos.svg" width="26" align="top" alt=""> Cada ano tem a sua resposta
 
@@ -50,17 +78,6 @@ No painel, você escolhe o ano e **os números, os gráficos e os textos mudam j
 <sub>* 2026 vai de janeiro a setembro e é comparado com os mesmos meses de 2025.</sub>
 
 ## <img src="imagens/icones/descoberta.svg" width="26" align="top" alt=""> Descobertas
-
-### Pontos que merecem atenção
-
-> **1. Vender mais não significa ganhar espaço**<br>
-> Em 2026, as vendas subiram de R$ 5,14B para R$ 5,37B, mas a fatia caiu, porque o mercado cresceu mais. Por isso, vale acompanhar a fatia, e não só o total vendido.
-
-> **2. O custo é a força da Bradesco, mas está subindo**<br>
-> De cada R$ 100 ganhos, ela gastava R$ 72,00 com sinistros e comissões em 2023 e gasta R$ 77,50 em 2026. Ainda é melhor que o mercado (R$ 83,30), mas pede acompanhamento mensal para a vantagem não diminuir.
-
-> **3. São Paulo pede cuidado antes de crescer**<br>
-> O estado é 28,7% das vendas. De cada R$ 100 ganhos lá, R$ 73,40 vão para sinistros, contra R$ 64,30 no mercado. É importante revisar preço e risco antes de buscar mais vendas no estado.
 
 ### Precisa de um olhar mais fundo
 
@@ -106,7 +123,7 @@ Modelo em estrela: as dimensões filtram as duas tabelas de valores.
 - O combinado não inclui despesas administrativas nem impostos.
 - Em 2019 e 2020, a Allianz aparece dividida em duas empresas, o que afeta o ranking.
 - Em estados pequenos, o sinistro do mercado pode ter valores muito fora do normal.
-- **K, M e B** significam mil, milhão e bilhão.
+- No painel, **K, M e B** significam mil, milhão e bilhão.
 
 **SQL:** [dim_uf e views para o Power BI](sql/dim_uf_e_views.sql)
 

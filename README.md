@@ -22,7 +22,7 @@ Usei os dados públicos da SUSEP, de janeiro de 2019 a setembro de 2026.
 
 ## Perdendo espaço desde 2024
 
-Em 2023 a Bradesco teve a maior fatia da série: 12,47% de todo o seguro auto do país, em 3º lugar. Em 2024 vendeu 4,2% menos, com o mercado crescendo.
+Em 2023 a Bradesco teve a maior fatia da série: 12,47% de todo o seguro auto do país, em 3º lugar. Em 2024 vendeu 1,8% menos, com o mercado crescendo.
 
 Depois voltou a crescer, só que devagar. De janeiro a setembro de 2026 cresceu 4,5%, contra 6,3% do mercado. A fatia está em 11,20% e a posição caiu para 4º.
 
@@ -101,6 +101,30 @@ Dá para escolher o ano, e os números e textos mudam junto. No painel, K, M e B
 | [2. Mercado](docs/pagina-2-mercado.md) | Posição e concorrentes |
 | [3. Crescimento saudável](docs/pagina-3-saude.md) | Sinistros, despesas e combinado |
 | [4. Estados](docs/pagina-4-estados.md) | Onde ganha e onde perde |
+
+<details>
+<summary><b>Ver as quatro páginas</b></summary>
+<br>
+
+Os valores de 2026 vão de janeiro a setembro.
+
+**Resumo.** A resposta em uma tela: perde espaço, mas o custo ainda é melhor que o do mercado.
+
+<img src="imagens/pagina1-resumo.png" alt="Resumo">
+
+**Mercado.** A Bradesco é a 4ª, com 11,2%, atrás de Porto Seguro, Allianz e Tokio Marine.
+
+<img src="imagens/pagina2-mercado.png" alt="Mercado">
+
+**Crescimento saudável.** O combinado segue melhor que o do mercado, mas piora desde 2023.
+
+<img src="imagens/pagina3-saude.png" alt="Crescimento saudável">
+
+**Estados.** São Paulo pede atenção: 28,7% das vendas, fatia de 7,9% e sinistro de 73,4%.
+
+<img src="imagens/pagina4-estados.png" alt="Estados">
+
+</details>
 
 <details>
 <summary><b>Ano a ano</b></summary>
